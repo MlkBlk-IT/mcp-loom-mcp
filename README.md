@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/mcp-loom-mcp/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Loom — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/mcp-loom-mcp/main/docs/mlkblk-banner-v5.svg" width="100%" alt="Loom — Malik Belkacemi · MLKBLK-IT" /></p>
 
 [![version](https://img.shields.io/badge/v0.1.3-ea4335?style=for-the-badge&labelColor=0b1f4d)](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases)
 
@@ -48,6 +48,16 @@
 > A portable MCP server that keeps the LLM context small by **moving** it out of the prompt — never by summarizing it.
 
 ---
+
+## What's new — 2026-11-28 — Repository hygiene & unified visuals
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🔐 security | Full-history secret scan | gitleaks 8.30.1 · all branches · 0 findings |
+| 🧹 privacy | Git history sanitised: author identity → GitHub noreply; local network details redacted | verified on a fresh clone: 0 occurrences |
+| 🛡️ hardening | GitHub secret scanning + push protection enabled | repository settings |
+| 🎨 visuals | Unified MLKBLK banner v5 (same design system as the profile) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Commit SHAs changed with the history rewrite — re-clone, or `git fetch && git reset --hard origin/<branch>` | — |
 
 ## Dashboard
 
