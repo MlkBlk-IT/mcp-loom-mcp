@@ -2,27 +2,21 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="Loom — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v8.svg" width="100%" alt="Loom — Malik Belkacemi · MLKBLK-IT" /></p>
 
 [![version](https://img.shields.io/badge/v0.1.3-ea4335?style=for-the-badge&labelColor=0b1f4d)](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases)
 
 <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/FastMCP-4285f4?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/SQLite%20%2B%20FTS5-ea4335?style=for-the-badge&logo=sqlite&logoColor=ea4335&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/100%25%20CPU%20%C2%B7%200%20GPU%20%C2%B7%200%20paid%20API-4285f4?style=for-the-badge&labelColor=0b1f4d" />
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/mlkblk-it-mcp-loom-19dcvu)](https://m8ven.ai/mcp/mlkblk-it-mcp-loom-19dcvu?s=readme) [![M8ven Score](https://m8ven.ai/badge/mcp/mlkblk-it-loom-41lyje)](https://m8ven.ai/mcp/mlkblk-it-loom-41lyje?s=readme)
-[![PyPI](https://img.shields.io/pypi/v/mcp-loom-mcp?style=flat-square&logo=pypi)](https://pypi.org/project/mcp-loom-mcp/) [![npm](https://img.shields.io/npm/v/mcp-loom-mcp?style=flat-square&logo=npm)](https://www.npmjs.com/package/mcp-loom-mcp) [![GitHub stars](https://img.shields.io/github/stars/MlkBlk-IT/mcp-loom-mcp?style=flat-square)](https://github.com/MlkBlk-IT/mcp-loom-mcp/stargazers) ![README views](https://hits.sh/github.com/MlkBlk-IT/mcp-loom-mcp.svg?label=README%20views)
-[![Downloads](https://img.shields.io/github/downloads/MlkBlk-IT/mcp-loom-mcp/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e)](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases)
-[![Page Views](https://komarev.com/ghpvc/?username=MlkBlk-IT-mcp-loom-mcp&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d)](https://github.com/MlkBlk-IT/mcp-loom-mcp)
+[![Downloads](https://img.shields.io/github/downloads/MlkBlk-IT/mcp-loom-mcp/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=34a853)](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases)
+[![Page Views](https://komarev.com/ghpvc/?username=MlkBlk-IT-mcp-loom-mcp&style=for-the-badge&color=4285f4&label=PAGE+VIEWS&labelColor=0b1f4d)](https://github.com/MlkBlk-IT/mcp-loom-mcp)
 
 </div>
 
-> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure,
-> CPU-only, documented honestly.
+> **Part of the [MLKBLK-IT ecosystem](https://github.com/MlkBlk-IT)** — local-first AI infrastructure, native apps & security, CPU-only, `$0` budget, runtime-verified.
 >
-> **Stack:** [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) (MCP tool gateway) ·
-> [Osiris](https://github.com/MlkBlk-IT/osiris) (context engine) ·
-> [KYRX](https://github.com/MlkBlk-IT/kyrx) (agent-fleet coordination) ·
-> [IcyCache](https://github.com/MlkBlk-IT/icycache) (LLM gateway + cache) ·
-> [Loom](https://github.com/MlkBlk-IT/mcp-loom-mcp) (portable context server)
+> **Ecosystem:** [ACT-AI](https://github.com/MlkBlk-IT/ACT-AI) · [Aurora](https://github.com/MlkBlk-IT/aurora-android) · [Smart RAM Booster](https://github.com/MlkBlk-IT/smart-ram-booster) · [Hermes](https://github.com/MlkBlk-IT/hermes-environment) · [KYRX](https://github.com/MlkBlk-IT/kyrx) · [IcyLoom](https://github.com/MlkBlk-IT/icy-loom) · [Osiris](https://github.com/MlkBlk-IT/osiris) · [IcyCache](https://github.com/MlkBlk-IT/icycache)
 
 
 # Loom — `mcp-loom-mcp`
@@ -429,3 +423,7 @@ Focus: Sysadmin + Cyber + AI + Cloud
 <sub>Original project and documentation by <strong>Malik Belkacemi · MLKBLK-IT</strong> · © 2026</sub>
 
 </div>
+
+---
+
+<sub>Designed & orchestrated by **Malik Belkacemi ([MlkBlk-IT](https://github.com/MlkBlk-IT))** — IT student & hybrid AI systems/product builder in Montréal (CPU-only, `$0` budget, AI-assisted & runtime-verified).</sub>
