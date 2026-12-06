@@ -10,6 +10,8 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/mlkblk-it-mcp-loom-19dcvu)](https://m8ven.ai/mcp/mlkblk-it-mcp-loom-19dcvu?s=readme) [![M8ven Score](https://m8ven.ai/badge/mcp/mlkblk-it-loom-41lyje)](https://m8ven.ai/mcp/mlkblk-it-loom-41lyje?s=readme)
 [![PyPI](https://img.shields.io/pypi/v/mcp-loom-mcp?style=flat-square&logo=pypi)](https://pypi.org/project/mcp-loom-mcp/) [![npm](https://img.shields.io/npm/v/mcp-loom-mcp?style=flat-square&logo=npm)](https://www.npmjs.com/package/mcp-loom-mcp) [![GitHub stars](https://img.shields.io/github/stars/MlkBlk-IT/mcp-loom-mcp?style=flat-square)](https://github.com/MlkBlk-IT/mcp-loom-mcp/stargazers) ![README views](https://hits.sh/github.com/MlkBlk-IT/mcp-loom-mcp.svg?label=README%20views)
+[![Downloads](https://img.shields.io/github/downloads/MlkBlk-IT/mcp-loom-mcp/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e)](https://github.com/MlkBlk-IT/mcp-loom-mcp/releases)
+[![Page Views](https://komarev.com/ghpvc/?username=MlkBlk-IT-mcp-loom-mcp&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d)](https://github.com/MlkBlk-IT/mcp-loom-mcp)
 
 </div>
 
